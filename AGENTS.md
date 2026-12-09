@@ -45,3 +45,5 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+Keep the portfolio markup, styles and interactions together in `src/routes/index.tsx` because it is requested as a single-file deliverable.
